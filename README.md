@@ -8,8 +8,6 @@
   <a href="https://github.com/kx-code?tab=repositories">Repositories</a>
   ·
   <a href="https://github.com/kx-code/vibe-coding-analytics">AI coding systems</a>
-  ·
-  <a href="https://github.com/kx-code/ghostty-config">Engineering environment</a>
 </p>
 
 <p align="center">
@@ -41,8 +39,6 @@ I build products from concept to production: interface, service architecture, au
 | Project | Description | Stack |
 | --- | --- | --- |
 | [vibe-coding-analytics](https://github.com/kx-code/vibe-coding-analytics) | Initialize, audit, and evolve project harnesses for modern AI coding agents. | JavaScript |
-| [ghostty-config](https://github.com/kx-code/ghostty-config) | Terminal configuration tuned for a focused daily engineering environment. | Config |
-| [sudoku-policies](https://github.com/kx-code/sudoku-policies) | Public legal policy pages for mobile apps and app-store distribution. | HTML |
 
 ## Technical Range
 
@@ -53,13 +49,6 @@ Data/Content  SEO systems, publishing workflows, analytics, automation
 Product       Prototyping, SaaS operations, payment flows, developer tooling
 Workflow      GitHub, CI, coding agents, documentation, repeatable project setup
 ```
-
-## GitHub Snapshot
-
-<p>
-  <img height="165" alt="kx-code GitHub stats" src="https://github-readme-stats.vercel.app/api?username=kx-code&show_icons=true&hide_border=true&include_all_commits=true&count_private=false" />
-  <img height="165" alt="kx-code top languages" src="https://github-readme-stats.vercel.app/api/top-langs/?username=kx-code&layout=compact&hide_border=true&langs_count=8" />
-</p>
 
 ## Development Rhythm
 
