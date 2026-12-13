@@ -1,4 +1,4 @@
-<h1 align="center">kx</h1>
+<h1 align="center">kx-code</h1>
 
 <p align="center">
   Product-minded engineer building AI-native tools, full-stack systems, and pragmatic developer workflows.
